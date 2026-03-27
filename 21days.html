@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+
+<html class="light" lang="ko"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>21-day Focus Recovery | Zenith Focus</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-surface": "#191c1d",
+              "on-primary-container": "#7dabb2",
+              "primary": "#00282e",
+              "primary-fixed": "#bcebf3",
+              "primary-fixed-dim": "#a0ced6",
+              "surface-container-high": "#e6e8e8",
+              "surface-container-lowest": "#ffffff",
+              "on-tertiary-fixed-variant": "#6d3900",
+              "on-tertiary-container": "#db9354",
+              "on-secondary-fixed-variant": "#264e41",
+              "on-secondary": "#ffffff",
+              "surface-dim": "#d8dada",
+              "secondary-container": "#c0ecda",
+              "surface-container-highest": "#e1e3e3",
+              "surface": "#f8fafa",
+              "surface-tint": "#38656c",
+              "secondary-fixed": "#c0ecda",
+              "on-surface-variant": "#43474e",
+              "on-error-container": "#93000a",
+              "on-background": "#191c1d",
+              "background": "#f8fafa",
+              "inverse-primary": "#a0ced6",
+              "secondary-fixed-dim": "#a5d0be",
+              "inverse-on-surface": "#eff1f1",
+              "tertiary-fixed": "#ffdcc2",
+              "outline-variant": "#c4c6cf",
+              "on-tertiary-fixed": "#2e1500",
+              "on-primary": "#ffffff",
+              "tertiary-fixed-dim": "#ffb77b",
+              "tertiary": "#3a1c00",
+              "on-secondary-container": "#446c5e",
+              "error": "#ba1a1a",
+              "error-container": "#ffdad6",
+              "surface-variant": "#e1e3e3",
+              "surface-container": "#eceeee",
+              "primary-container": "#0c3f46",
+              "on-primary-fixed": "#001f24",
+              "on-secondary-fixed": "#002117",
+              "inverse-surface": "#2e3131",
+              "on-primary-fixed-variant": "#1e4d54",
+              "surface-container-low": "#f2f4f4",
+              "outline": "#74777f",
+              "on-tertiary": "#ffffff",
+              "on-error": "#ffffff",
+              "surface-bright": "#f8fafa",
+              "secondary": "#3e6658",
+              "tertiary-container": "#5a2e00"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Manrope"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .tonal-transition {
+            background: linear-gradient(to bottom, rgba(248, 250, 250, 1), rgba(248, 250, 250, 0));
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #00282e 0%, #0c3f46 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface antialiased pb-32">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl shadow-sm shadow-cyan-900/5 px-6 py-4 flex items-center justify-between w-full">
+<div class="flex items-center gap-4">
+<button class="text-cyan-950 hover:bg-slate-100/50 transition-colors active:scale-95 duration-200 p-2 rounded-full">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="font-manrope font-bold text-cyan-900 text-lg">Focus Recovery</h1>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<span class="font-manrope text-sm font-semibold tracking-tight text-cyan-900">Program</span>
+<span class="font-manrope text-sm font-semibold tracking-tight text-slate-400 hover:bg-slate-100/50 transition-colors cursor-pointer px-3 py-1 rounded-md">Curriculum</span>
+<span class="font-manrope text-sm font-semibold tracking-tight text-slate-400 hover:bg-slate-100/50 transition-colors cursor-pointer px-3 py-1 rounded-md">Reviews</span>
+</nav>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="px-6 py-12 md:py-24 max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-12">
+<div class="w-full md:w-3/5">
+<div class="inline-flex items-center px-4 py-1.5 rounded-full bg-secondary-container/30 text-secondary font-semibold text-xs tracking-widest uppercase mb-6">
+                    Zenith Exclusive
+                </div>
+<h2 class="text-5xl md:text-7xl font-extrabold tracking-tight text-primary leading-[1.1] mb-8">
+                    21-Day Focus Recovery<br/>
+<span class="font-light text-primary/80">21일 집중력 회복</span>
+</h2>
+<p class="text-lg md:text-xl text-on-surface-variant max-w-2xl leading-relaxed mb-10">
+                    Your attention is being harvested by algorithms. Reclaim your cognitive freedom through our curated, science-led behavioral architecture. Move from passive scrolling to deep, intentional creation.
+                </p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-gradient-to-br from-primary to-primary-container text-on-primary px-8 py-4 rounded-xl font-bold text-lg shadow-xl shadow-primary/10 hover:shadow-primary/20 transition-all active:scale-95">
+                        Start the Journey
+                    </button>
+<button class="bg-surface-container-high text-primary px-8 py-4 rounded-xl font-bold text-lg hover:bg-surface-container-highest transition-all active:scale-95">
+                        View Sample
+                    </button>
+</div>
+</div>
+<div class="w-full md:w-2/5">
+<div class="relative rounded-[2.5rem] overflow-hidden shadow-2xl shadow-primary/5 aspect-[4/5]">
+<img alt="Mindful person sitting in a modern, serene interior with natural light" class="object-cover w-full h-full" data-alt="A person sitting in a quiet, minimalist architectural space with large windows and soft morning sunlight filtering through, looking peaceful" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAui4tkfjtFECSursVF3dWsFt7JZzkMBvCoR3IxIVIvVNgk4v6tHWfJvUWseUXufH4lGrHbqGW5beIuDCTCaEOWk2nnbvY3YjKuM9DBNQqjLve36WP9XZK42CbwkEhVm7LgG7xjJUAX8bBHnehYE5w8e9r1-y-G1tXQNysY_n-li0j95bkUOTFbuRmRtk2pKTsVEIam2vzY0pWn4vR47aRK9jj3Bi93dPlbsxD_NaXuD1vToN9_7JAIf2idq5IxgtAtad-oQwOFNG4w"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/40 to-transparent"></div>
+</div>
+</div>
+</section>
+<!-- Program Overview: Bento Grid -->
+<section class="px-6 py-20 bg-surface-container-low">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-4">
+<div class="max-w-xl">
+<h3 class="text-3xl font-bold text-primary mb-4">Sophisticated Foundation</h3>
+<p class="text-on-surface-variant">The architecture of your attention requires more than just willpower. We provide the structural tools for lasting change.</p>
+</div>
+<div class="hidden md:block h-px flex-1 bg-outline-variant/30 mx-12 mb-4"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Feature 1 -->
+<div class="md:col-span-7 bg-surface-container-lowest p-10 rounded-xl flex flex-col justify-between group hover:shadow-lg transition-shadow">
+<div class="bg-secondary-container/20 w-14 h-14 rounded-full flex items-center justify-center mb-8">
+<span class="material-symbols-outlined text-secondary text-3xl">psychology</span>
+</div>
+<div>
+<h4 class="text-2xl font-bold text-primary mb-4">Science-based curriculum</h4>
+<p class="text-on-surface-variant leading-relaxed">Built on neuroplasticity and cognitive behavioral therapy principles to rewire the dopamine loops created by modern digital consumption.</p>
+</div>
+</div>
+<!-- Feature 2 -->
+<div class="md:col-span-5 bg-primary text-on-primary p-10 rounded-xl flex flex-col justify-between">
+<div class="bg-primary-container w-14 h-14 rounded-full flex items-center justify-center mb-8">
+<span class="material-symbols-outlined text-primary-fixed-dim text-3xl">groups</span>
+</div>
+<div>
+<h4 class="text-2xl font-bold mb-4">Community support</h4>
+<p class="text-on-primary-container leading-relaxed">Join a curated cohort of like-minded professionals dedicated to high-performance focus and mental clarity.</p>
+</div>
+</div>
+<!-- Feature 3 -->
+<div class="md:col-span-12 bg-surface-container-high p-10 rounded-xl flex flex-col md:flex-row items-center gap-12">
+<div class="md:w-1/2">
+<div class="bg-tertiary-container/10 w-14 h-14 rounded-full flex items-center justify-center mb-8">
+<span class="material-symbols-outlined text-tertiary-container text-3xl">auto_fix_high</span>
+</div>
+<h4 class="text-2xl font-bold text-primary mb-4">1:1 Coaching (Optional)</h4>
+<p class="text-on-surface-variant leading-relaxed">Bespoke guidance tailored to your specific digital ecosystem. Our focus architects help you design a distraction-free workflow that actually sticks.</p>
+</div>
+<div class="md:w-1/2 rounded-xl overflow-hidden shadow-inner">
+<img alt="Professional workspace with minimalist tools" class="w-full h-64 object-cover" data-alt="A clean, organized desk with a notebook, a glass of water, and a single green plant in a high-end office setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJQdB5SJSoHXHEA-BTmpQFMaBXeNPs4GL_BFvRAEUtmQu6DZzW5wfswikLXnE6DzexQc0bhgIa0BIIyFQN3F5RUx7e_5molZux0bFPJZtsdCUrTC4H01AR6a906Lu1lzPW7brdkww7r6U-OCNracPWEp4kpPS0on2dAvTzHBYjyNwwsWFC7KQVoz40ZZGUhWvY6LKlZZC1fx5nkhhqPBmNa9khJ79YibAs5TpQXS6mj1Gg2iBNulCkWBFV-lG1jAqfND6YAdngagdR"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Curriculum Timeline -->
+<section class="px-6 py-24 max-w-7xl mx-auto">
+<h3 class="text-4xl font-extrabold text-primary mb-20 text-center">The 3-Phase Transformation</h3>
+<div class="relative">
+<!-- Line -->
+<div class="absolute left-1/2 top-0 bottom-0 w-px bg-outline-variant/50 hidden md:block -translate-x-1/2"></div>
+<!-- Week 1 -->
+<div class="relative flex flex-col md:flex-row items-center mb-32 group">
+<div class="md:w-1/2 md:pr-24 text-right mb-8 md:mb-0 order-2 md:order-1">
+<span class="text-sm font-bold text-secondary uppercase tracking-widest mb-2 block">Week 01</span>
+<h4 class="text-3xl font-bold text-primary mb-4">Detox (알고리즘 디톡스)</h4>
+<p class="text-on-surface-variant leading-relaxed">We begin by breaking the immediate tether. Identifying digital triggers and implementing the "Shield Protocol" to silence the noise.</p>
+</div>
+<div class="z-10 bg-primary w-12 h-12 rounded-full flex items-center justify-center text-on-primary ring-8 ring-surface order-1 md:order-2">
+<span class="material-symbols-outlined">block</span>
+</div>
+<div class="md:w-1/2 md:pl-24 order-3">
+<div class="bg-surface-container-low p-6 rounded-xl border-l-4 border-secondary">
+<ul class="space-y-3 text-sm text-on-surface">
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-secondary scale-75">check_circle</span> Notification Audit</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-secondary scale-75">check_circle</span> Dopamine Reset Protocol</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-secondary scale-75">check_circle</span> Environment Optimization</li>
+</ul>
+</div>
+</div>
+</div>
+<!-- Week 2 -->
+<div class="relative flex flex-col md:flex-row items-center mb-32 group">
+<div class="md:w-1/2 md:pr-24 order-3 md:order-1">
+<div class="bg-surface-container-low p-6 rounded-xl border-r-4 border-primary-container">
+<ul class="space-y-3 text-sm text-on-surface">
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary-container scale-75">check_circle</span> Monotasking Mastery</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary-container scale-75">check_circle</span> Deep Work Sprints</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary-container scale-75">check_circle</span> Mental Endurance Training</li>
+</ul>
+</div>
+</div>
+<div class="z-10 bg-primary-container w-12 h-12 rounded-full flex items-center justify-center text-primary-fixed ring-8 ring-surface order-1">
+<span class="material-symbols-outlined">center_focus_strong</span>
+</div>
+<div class="md:w-1/2 md:pl-24 mb-8 md:mb-0 order-2">
+<span class="text-sm font-bold text-primary-container uppercase tracking-widest mb-2 block">Week 02</span>
+<h4 class="text-3xl font-bold text-primary mb-4">Deep Work Practice (딥워크 연습)</h4>
+<p class="text-on-surface-variant leading-relaxed">Rebuilding your attention span. Practical sessions on achieving 'Flow' state and maintaining focus for extended, productive periods.</p>
+</div>
+</div>
+<!-- Week 3 -->
+<div class="relative flex flex-col md:flex-row items-center group">
+<div class="md:w-1/2 md:pr-24 text-right mb-8 md:mb-0 order-2 md:order-1">
+<span class="text-sm font-bold text-tertiary-container uppercase tracking-widest mb-2 block">Week 03</span>
+<h4 class="text-3xl font-bold text-primary mb-4">Sustainability (지속 가능한 습관)</h4>
+<p class="text-on-surface-variant leading-relaxed">Creating a permanent architecture for your lifestyle. Integrating focus habits into your social and professional world long-term.</p>
+</div>
+<div class="z-10 bg-tertiary-container w-12 h-12 rounded-full flex items-center justify-center text-tertiary-fixed ring-8 ring-surface order-1 md:order-2">
+<span class="material-symbols-outlined">eco</span>
+</div>
+<div class="md:w-1/2 md:pl-24 order-3">
+<div class="bg-surface-container-low p-6 rounded-xl border-l-4 border-tertiary-container">
+<ul class="space-y-3 text-sm text-on-surface">
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-tertiary-container scale-75">check_circle</span> Long-term Habit Anchoring</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-tertiary-container scale-75">check_circle</span> Social Focus Boundaries</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-tertiary-container scale-75">check_circle</span> Weekly Review Systems</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="px-6 py-24 bg-primary text-on-primary">
+<div class="max-w-7xl mx-auto overflow-hidden">
+<div class="flex flex-col md:flex-row gap-12 items-center">
+<div class="md:w-1/3">
+<h3 class="text-3xl font-bold mb-6">Success Stories</h3>
+<p class="text-primary-fixed-dim leading-relaxed">Real outcomes from individuals who chose to step outside the feed and into their purpose.</p>
+</div>
+<div class="md:w-2/3 grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="bg-primary-container p-8 rounded-xl border border-white/10">
+<span class="material-symbols-outlined text-primary-fixed mb-4">format_quote</span>
+<p class="text-lg italic mb-6">"This program didn't just give me time back; it gave me my mind back. I've finished a book draft I've been 'starting' for three years."</p>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-slate-400"></div>
+<div>
+<p class="font-bold text-sm">Ji-won Han</p>
+<p class="text-xs text-primary-fixed-dim">Creative Director</p>
+</div>
+</div>
+</div>
+<div class="bg-primary-container p-8 rounded-xl border border-white/10">
+<span class="material-symbols-outlined text-primary-fixed mb-4">format_quote</span>
+<p class="text-lg italic mb-6">"The 1:1 coaching changed everything. We identified triggers I didn't even know I had. My productivity has effectively tripled."</p>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-slate-500"></div>
+<div>
+<p class="font-bold text-sm">Marcus Chen</p>
+<p class="text-xs text-primary-fixed-dim">Software Architect</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Pricing / CTA -->
+<section class="px-6 py-24 max-w-4xl mx-auto text-center">
+<h3 class="text-4xl font-extrabold text-primary mb-6">Ready to Reclaim Your Focus?</h3>
+<p class="text-on-surface-variant text-xl mb-12">Invest in your most valuable asset: your attention.</p>
+<div class="bg-white rounded-[2rem] p-12 shadow-2xl shadow-primary/10 border border-outline-variant/10 relative overflow-hidden">
+<div class="absolute top-0 right-0 p-8">
+<span class="text-6xl font-thin text-primary/5 select-none">ZENITH</span>
+</div>
+<div class="relative z-10">
+<p class="text-primary font-bold text-sm tracking-widest uppercase mb-4">Full 21-Day Access</p>
+<div class="flex items-center justify-center gap-2 mb-8">
+<span class="text-2xl font-light text-on-surface-variant line-through">₩450,000</span>
+<span class="text-6xl font-extrabold text-primary tracking-tighter">₩290,000</span>
+</div>
+<ul class="max-w-xs mx-auto text-left space-y-4 mb-12">
+<li class="flex items-center gap-3 text-on-surface"><span class="material-symbols-outlined text-secondary">verified</span> Lifetime Curriculum Access</li>
+<li class="flex items-center gap-3 text-on-surface"><span class="material-symbols-outlined text-secondary">verified</span> Weekly Live Group Sessions</li>
+<li class="flex items-center gap-3 text-on-surface"><span class="material-symbols-outlined text-secondary">verified</span> Digital Toolkit &amp; Templates</li>
+<li class="flex items-center gap-3 text-on-surface"><span class="material-symbols-outlined text-secondary">verified</span> Exclusive Alumni Network</li>
+</ul>
+<button class="w-full bg-gradient-to-r from-primary to-primary-container text-on-primary py-5 rounded-xl font-bold text-xl shadow-lg shadow-primary/20 hover:shadow-primary/30 transition-all active:scale-95 mb-6">
+                        Start the Journey
+                    </button>
+<p class="text-sm text-on-surface-variant">7-day money back guarantee. No questions asked.</p>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="md:hidden fixed bottom-0 w-full z-50 rounded-t-[1.5rem] bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl shadow-[0_-4px_40px_rgba(25,28,29,0.04)] flex justify-around items-center px-4 pb-6 pt-3">
+<div class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 px-5 py-2 active:scale-90 duration-300 ease-out transition-all">
+<span class="material-symbols-outlined" data-icon="auto_stories">auto_stories</span>
+<span class="font-manrope text-[10px] font-medium tracking-wide">Library</span>
+</div>
+<div class="flex flex-col items-center justify-center bg-cyan-900 dark:bg-cyan-100 text-white dark:text-cyan-950 rounded-full px-5 py-2 active:scale-90 duration-300 ease-out transition-all">
+<span class="material-symbols-outlined" data-icon="center_focus_strong" style="font-variation-settings: 'FILL' 1;">center_focus_strong</span>
+<span class="font-manrope text-[10px] font-medium tracking-wide">Focus</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 px-5 py-2 active:scale-90 duration-300 ease-out transition-all">
+<span class="material-symbols-outlined" data-icon="bar_chart">bar_chart</span>
+<span class="font-manrope text-[10px] font-medium tracking-wide">Stats</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 px-5 py-2 active:scale-90 duration-300 ease-out transition-all">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-manrope text-[10px] font-medium tracking-wide">Profile</span>
+</div>
+</nav>
+</body></html>

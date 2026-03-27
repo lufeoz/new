@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Digital Sanctuary - 14-Day Digital Diet</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-tint": "#38656c",
+              "inverse-primary": "#a0ced6",
+              "surface-container-highest": "#e1e3e3",
+              "on-error-container": "#93000a",
+              "primary": "#00282e",
+              "secondary-container": "#c0ecda",
+              "primary-container": "#0c3f46",
+              "surface-variant": "#e1e3e3",
+              "secondary-fixed-dim": "#a5d0be",
+              "primary-fixed": "#bcebf3",
+              "surface-container-high": "#e6e8e8",
+              "surface": "#f8fafa",
+              "error": "#ba1a1a",
+              "tertiary-fixed-dim": "#ffb77b",
+              "primary-fixed-dim": "#a0ced6",
+              "error-container": "#ffdad6",
+              "on-background": "#191c1d",
+              "surface-container-lowest": "#ffffff",
+              "on-surface-variant": "#43474e",
+              "on-error": "#ffffff",
+              "secondary": "#3e6658",
+              "surface-dim": "#d8dada",
+              "on-surface": "#191c1d",
+              "on-primary": "#ffffff",
+              "tertiary-fixed": "#ffdcc2",
+              "on-secondary": "#ffffff",
+              "outline": "#74777f",
+              "surface-container": "#eceeee",
+              "on-primary-fixed": "#001f24",
+              "inverse-on-surface": "#eff1f1",
+              "on-secondary-container": "#446c5e",
+              "on-tertiary-fixed": "#2e1500",
+              "on-primary-fixed-variant": "#1e4d54",
+              "on-tertiary": "#ffffff",
+              "tertiary": "#3a1c00",
+              "surface-bright": "#f8fafa",
+              "background": "#f8fafa",
+              "on-tertiary-fixed-variant": "#6d3900",
+              "on-primary-container": "#7dabb2",
+              "on-secondary-fixed-variant": "#264e41",
+              "inverse-surface": "#2e3131",
+              "outline-variant": "#c4c6cf",
+              "secondary-fixed": "#c0ecda",
+              "on-tertiary-container": "#db9354",
+              "on-secondary-fixed": "#002117",
+              "surface-container-low": "#f2f4f4",
+              "tertiary-container": "#5a2e00"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Manrope"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .glass-nav {
+        background: rgba(255, 255, 255, 0.8);
+        backdrop-filter: blur(20px);
+      }
+      .asymmetric-grid {
+        display: grid;
+        grid-template-columns: 1.2fr 0.8fr;
+        gap: 2rem;
+      }
+      @media (max-width: 768px) {
+        .asymmetric-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl shadow-sm dark:shadow-none">
+<div class="flex items-center justify-between px-6 py-4 w-full max-w-7xl mx-auto">
+<div class="flex items-center gap-4">
+<button class="p-2 hover:bg-slate-100/50 dark:hover:bg-slate-800/50 transition-colors rounded-full active:scale-95 duration-200">
+<span class="material-symbols-outlined text-cyan-950 dark:text-cyan-50">menu</span>
+</button>
+<h1 class="text-xl font-bold text-cyan-950 dark:text-cyan-50 tracking-tighter font-manrope">Digital Sanctuary</h1>
+</div>
+<div class="flex items-center gap-6 hidden md:flex">
+<nav class="flex gap-8">
+<a class="text-cyan-900 dark:text-cyan-100 font-bold font-manrope text-sm tracking-tight" href="#">Focus</a>
+<a class="text-slate-500 dark:text-slate-400 font-manrope text-sm font-semibold tracking-tight hover:text-cyan-800" href="#">Journey</a>
+<a class="text-slate-500 dark:text-slate-400 font-manrope text-sm font-semibold tracking-tight hover:text-cyan-800" href="#">Library</a>
+</nav>
+</div>
+<div class="w-10 h-10 rounded-full bg-surface-container-highest overflow-hidden">
+<img alt="User profile" class="w-full h-full object-cover" data-alt="Minimalist avatar placeholder of a user profile silhouette in soft grey tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-7QLjbRg2DAr8yIy1a1QyHLamDukQw6QLh9B-dR3UH5kxQj685TrA293PnIrRbNQIjEK4iNDPKnhZZToVv83kbvMLbqwREmU6NB1TNt_C53jLkfBw4xoGvy8I4oZCACtnF2-gMwpO_TWwr0qTKVSQTKsXqkOOO2VGkxB_cBa7x9_FtP7O4cAhmSNjCXzLaelTJTp5WyillnxYokikKVp19OjNKf4sAAWZpB5XDDlJC-EQMDCiY5wyI2xxxHVg7EBb4JOgIyA3ZrvG"/>
+</div>
+</div>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-7xl mx-auto">
+<!-- Hero Section -->
+<section class="mb-20">
+<div class="asymmetric-grid items-center">
+<div class="space-y-8">
+<div class="inline-flex items-center px-4 py-1.5 rounded-full bg-secondary-container/30 text-secondary font-semibold text-xs uppercase tracking-widest">
+                        14-Day Immersive Program
+                    </div>
+<h2 class="text-6xl md:text-7xl font-extrabold text-primary tracking-tighter leading-[1.1]">
+                        14-Day Digital Diet <br/>
+<span class="font-light text-primary/60">(14일 디지털 다이어트)</span>
+</h2>
+<p class="text-xl text-on-surface-variant max-w-xl leading-relaxed font-light">
+                        Transition from mindless scrolling to intentional consumption. This isn't a detox; it's a recalibration of your digital soul.
+                    </p>
+<div class="flex flex-wrap gap-4 pt-4">
+<button class="px-8 py-4 bg-gradient-to-br from-primary to-primary-container text-on-primary rounded-xl font-bold tracking-tight shadow-xl shadow-primary/10 hover:opacity-90 transition-all active:scale-95">
+                            Start the Diet
+                        </button>
+<button class="px-8 py-4 bg-surface-container-high text-primary rounded-xl font-bold tracking-tight hover:bg-surface-container-highest transition-all">
+                            Learn More
+                        </button>
+</div>
+</div>
+<div class="relative h-[500px] rounded-[2.5rem] overflow-hidden shadow-2xl">
+<img alt="Digital Balance" class="w-full h-full object-cover" data-alt="Serene morning scene with a small stack of books and a steaming cup of tea on a wooden table, soft natural light through a window, minimalist aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXsWE5PzjGLMF5ajFrKhNkiORiZwFZZSExQfd2vVzp_9a6ze_w-U11DJ6mWstQIMXhRNLfol2s11AhyuMUdWp4w_ul3jr4H3TKvyOlXuK1K-IibIxzUzfSjCSHARn3TaUXWh6TVtiAO-UGWGEBb4Abvtc1ZoxL5R7Q9zENWGNXfQFSDGZIPHqALrq5GyfxuBYmQYzNijAL0_jDQRQLlu8w1m5aToWMY355Mhgp6RPOC5FNmeWTzYJJHbl5AlDmcH0jS7CuAFQtGXeH"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/40 to-transparent"></div>
+</div>
+</div>
+</section>
+<!-- Curriculum Phase Section -->
+<section class="mb-24">
+<div class="flex items-end justify-between mb-12">
+<div class="space-y-2">
+<h3 class="text-sm font-bold text-secondary uppercase tracking-[0.2em]">The Curriculum</h3>
+<h4 class="text-4xl font-bold text-primary tracking-tight">Three Phases to Clarity</h4>
+</div>
+<div class="hidden md:block h-px bg-outline-variant/20 flex-1 mx-12 mb-4"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Phase 1 -->
+<div class="bg-surface-container-low p-10 rounded-[2rem] space-y-6 transition-all hover:bg-surface-container shadow-sm border border-white/40">
+<div class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-primary text-3xl">analytics</span>
+</div>
+<div>
+<span class="text-xs font-bold text-secondary mb-1 block">Phase 1: Days 1-3</span>
+<h5 class="text-2xl font-extrabold text-primary mb-3">The Inventory</h5>
+<p class="text-on-surface-variant text-sm leading-relaxed">
+                            Audit your current digital habits. Identify triggers, time-sinks, and the emotional roots of your screen time. Awareness is the first step.
+                        </p>
+</div>
+</div>
+<!-- Phase 2 -->
+<div class="bg-primary text-on-primary p-10 rounded-[2rem] space-y-6 relative overflow-hidden shadow-2xl">
+<div class="absolute top-0 right-0 p-8 opacity-10">
+<span class="material-symbols-outlined text-9xl">bolt</span>
+</div>
+<div class="w-14 h-14 bg-primary-container rounded-2xl flex items-center justify-center shadow-inner">
+<span class="material-symbols-outlined text-on-primary text-3xl">cleaning_services</span>
+</div>
+<div class="relative z-10">
+<span class="text-xs font-bold text-secondary-fixed-dim mb-1 block">Phase 2: Days 4-10</span>
+<h5 class="text-2xl font-extrabold mb-3">The Cleanse</h5>
+<p class="text-on-primary/70 text-sm leading-relaxed">
+                            Implement strict limits and deep focus sessions. We strip away the noise to rediscover the silence that feeds creativity and peace.
+                        </p>
+</div>
+</div>
+<!-- Phase 3 -->
+<div class="bg-surface-container-low p-10 rounded-[2rem] space-y-6 transition-all hover:bg-surface-container shadow-sm border border-white/40">
+<div class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-primary text-3xl">auto_awesome</span>
+</div>
+<div>
+<span class="text-xs font-bold text-secondary mb-1 block">Phase 3: Days 11-14</span>
+<h5 class="text-2xl font-extrabold text-primary mb-3">The New Normal</h5>
+<p class="text-on-surface-variant text-sm leading-relaxed">
+                            Establish sustainable daily routines that stick. We build the architecture of your new digital life, centered on intention.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Features Bento Grid -->
+<section class="mb-24 grid grid-cols-1 md:grid-cols-4 gap-6">
+<div class="md:col-span-2 bg-secondary-container/20 p-8 rounded-[2rem] flex flex-col justify-between border border-secondary-container/30">
+<div class="space-y-4">
+<h5 class="text-2xl font-bold text-primary">Daily Reflection</h5>
+<p class="text-on-surface-variant text-sm leading-relaxed">Guided prompts to help you process your relationship with technology every single evening.</p>
+</div>
+<div class="mt-8 flex gap-2">
+<div class="h-1 flex-1 bg-secondary rounded-full"></div>
+<div class="h-1 flex-1 bg-secondary/30 rounded-full"></div>
+<div class="h-1 flex-1 bg-secondary/30 rounded-full"></div>
+</div>
+</div>
+<div class="md:col-span-1 bg-white p-8 rounded-[2rem] shadow-sm flex flex-col items-center justify-center text-center space-y-4">
+<div class="relative w-24 h-24">
+<svg class="w-full h-full transform -rotate-90">
+<circle class="text-secondary-container/30" cx="48" cy="48" fill="transparent" r="40" stroke="currentColor" stroke-width="8"></circle>
+<circle class="text-secondary" cx="48" cy="48" fill="transparent" r="40" stroke="currentColor" stroke-dasharray="251" stroke-dashoffset="60" stroke-linecap="round" stroke-width="8"></circle>
+</svg>
+<div class="absolute inset-0 flex items-center justify-center text-primary font-bold">75%</div>
+</div>
+<h6 class="font-bold text-primary">Habit Tracker</h6>
+</div>
+<div class="md:col-span-1 bg-surface-container-high p-8 rounded-[2rem] flex flex-col justify-center space-y-4">
+<span class="material-symbols-outlined text-primary text-4xl">psychology</span>
+<h6 class="font-bold text-primary">Personalized Feedback</h6>
+<p class="text-xs text-on-surface-variant leading-tight">AI-driven insights based on your specific usage patterns and reflection notes.</p>
+</div>
+</section>
+<!-- Testimonial Section -->
+<section class="mb-24">
+<div class="bg-surface-container-lowest p-12 md:p-20 rounded-[3rem] shadow-sm relative overflow-hidden">
+<div class="absolute top-0 left-0 w-32 h-32 bg-secondary/5 rounded-br-full"></div>
+<div class="relative z-10 max-w-3xl mx-auto text-center space-y-8">
+<span class="material-symbols-outlined text-6xl text-secondary/40">format_quote</span>
+<blockquote class="text-3xl md:text-4xl font-light italic text-primary leading-tight">
+                        "The Digital Diet didn't just help me put my phone down—it helped me find my focus again. I'm reading books for the first time in years."
+                    </blockquote>
+<div class="flex items-center justify-center gap-4">
+<div class="w-12 h-12 rounded-full overflow-hidden">
+<img alt="User testimonial" class="w-full h-full object-cover" data-alt="Portrait of a calm middle-aged man with short hair, smiling gently against a blurred outdoor background, warm natural tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCpA7jf7DREI9b6R1A6LklIjz5bjdisCx-QJIIbDYx7_MqX6PHopgj1k_zBRkc0yRB_XFZbH0eQjr8BE0FBWDNUvJL-S4IqohXVGKXBH1ZaLVat09zHeawyl9qlgQNBx9Z1Uwq5_VawjCQWpuy2jFXzkImYN4f8EOt0w2iKA0faCWIjYvPZrOaZX9ZN8ijNaXoc1dwyRXzKruIITQR98xOIz48_x8zWD6mIWKWH_2XhyMAqq9LYifm0ygkkeX3BTufPrHTC8dQLYYkK"/>
+</div>
+<div class="text-left">
+<p class="font-bold text-primary">Ji-hoon Kim</p>
+<p class="text-xs text-on-surface-variant">Completed in Oct 2023</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="md:hidden fixed bottom-0 w-full z-50 pb-safe bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl shadow-[0_-4px_20px_0_rgba(0,0,0,0.04)]">
+<div class="flex justify-around items-center w-full px-4 h-20">
+<a class="flex flex-col items-center justify-center bg-cyan-950 dark:bg-cyan-100 text-white dark:text-cyan-950 rounded-2xl px-5 py-2 transition-all duration-400 active:scale-90 duration-300 ease-out" href="#">
+<span class="material-symbols-outlined" data-icon="filter_vintage">filter_vintage</span>
+<span class="font-manrope text-[10px] font-medium tracking-wide uppercase mt-1">Focus</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-5 py-2 hover:text-cyan-800 dark:hover:text-cyan-200" href="#">
+<span class="material-symbols-outlined" data-icon="auto_awesome">auto_awesome</span>
+<span class="font-manrope text-[10px] font-medium tracking-wide uppercase mt-1">Journey</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-5 py-2 hover:text-cyan-800 dark:hover:text-cyan-200" href="#">
+<span class="material-symbols-outlined" data-icon="import_contacts">import_contacts</span>
+<span class="font-manrope text-[10px] font-medium tracking-wide uppercase mt-1">Library</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-5 py-2 hover:text-cyan-800 dark:hover:text-cyan-200" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-manrope text-[10px] font-medium tracking-wide uppercase mt-1">Profile</span>
+</a>
+</div>
+</nav>
+</body></html>
