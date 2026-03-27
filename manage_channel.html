@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Manage Channels - Focus</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container-low": "#f2f4f4",
+              "primary-container": "#0c3f46",
+              "error": "#ba1a1a",
+              "on-background": "#191c1d",
+              "surface-tint": "#38656c",
+              "inverse-primary": "#a0ced6",
+              "background": "#f8fafa",
+              "on-primary": "#ffffff",
+              "on-error": "#ffffff",
+              "error-container": "#ffdad6",
+              "on-error-container": "#93000a",
+              "outline": "#74777f",
+              "on-secondary": "#ffffff",
+              "on-tertiary-fixed": "#2e1500",
+              "on-surface": "#191c1d",
+              "surface-container-highest": "#e1e3e3",
+              "primary": "#00282e",
+              "surface-container-high": "#e6e8e8",
+              "tertiary-fixed-dim": "#ffb77b",
+              "surface": "#f8fafa",
+              "tertiary": "#3a1c00",
+              "on-surface-variant": "#43474e",
+              "on-tertiary-fixed-variant": "#6d3900",
+              "inverse-on-surface": "#eff1f1",
+              "surface-container-lowest": "#ffffff",
+              "outline-variant": "#c4c6cf",
+              "primary-fixed": "#bcebf3",
+              "on-primary-fixed": "#001f24",
+              "on-tertiary-container": "#db9354",
+              "surface-bright": "#f8fafa",
+              "surface-variant": "#e1e3e3",
+              "tertiary-fixed": "#ffdcc2",
+              "secondary": "#3e6658",
+              "on-primary-fixed-variant": "#1e4d54",
+              "secondary-fixed-dim": "#a5d0be",
+              "on-secondary-container": "#446c5e",
+              "inverse-surface": "#2e3131",
+              "tertiary-container": "#5a2e00",
+              "secondary-fixed": "#c0ecda",
+              "primary-fixed-dim": "#a0ced6",
+              "on-primary-container": "#7dabb2",
+              "on-tertiary": "#ffffff",
+              "secondary-container": "#c0ecda",
+              "surface-container": "#eceeee",
+              "surface-dim": "#d8dada",
+              "on-secondary-fixed": "#002117",
+              "on-secondary-fixed-variant": "#264e41"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Manrope"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .tonal-surface-transition {
+            transition: background-color 0.3s ease;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-fixed">
+<!-- TopAppBar -->
+<header class="bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl fixed top-0 w-full z-50 shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center px-6 h-16 w-full max-w-7xl mx-auto">
+<div class="flex items-center gap-4">
+<button class="hover:bg-slate-100/50 dark:hover:bg-slate-800/50 transition-colors active:scale-95 duration-200 p-2 rounded-full">
+<span class="material-symbols-outlined text-indigo-900 dark:text-indigo-100">notes</span>
+</button>
+<h1 class="font-manrope text-xl font-bold tracking-tight text-indigo-900 dark:text-indigo-100">Focus</h1>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-indigo-900 dark:text-indigo-100 p-2 hover:bg-slate-100/50 rounded-full cursor-pointer">notifications</span>
+</div>
+</div>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-3xl mx-auto">
+<!-- Hero Section / Header -->
+<section class="mb-12">
+<h2 class="text-[3.5rem] font-bold leading-tight tracking-tight text-primary mb-2">Manage Channels</h2>
+<p class="text-on-surface-variant text-lg max-w-md">Curate the streams of information that shape your digital environment.</p>
+</section>
+<!-- Search Bar -->
+<div class="relative mb-10">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline">search</span>
+<input class="w-full bg-surface-container-low border-none rounded-xl py-4 pl-12 pr-4 focus:ring-2 focus:ring-primary/20 placeholder:text-outline transition-all" placeholder="Search for new sources..." type="text"/>
+</div>
+<!-- Account Sync Indicator -->
+<div class="flex items-center justify-between p-4 mb-10 rounded-xl bg-secondary-fixed/20 border border-secondary-fixed">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 flex items-center justify-center bg-white rounded-full shadow-sm">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">account_circle</span>
+</div>
+<div>
+<p class="text-sm font-bold text-on-secondary-fixed">Synced with Google</p>
+<p class="text-xs text-on-secondary-fixed-variant opacity-80">Last update: 12 mins ago</p>
+</div>
+</div>
+<button class="text-xs font-bold uppercase tracking-widest text-primary hover:underline">Refresh</button>
+</div>
+<!-- Tabs -->
+<nav class="flex gap-8 mb-8 border-b border-outline-variant/15">
+<button class="pb-4 text-sm font-extrabold text-primary border-b-2 border-primary">YouTube</button>
+<button class="pb-4 text-sm font-semibold text-on-surface-variant hover:text-primary transition-colors">SNS</button>
+<button class="pb-4 text-sm font-semibold text-on-surface-variant hover:text-primary transition-colors">News</button>
+</nav>
+<!-- Channel List -->
+<div class="space-y-4">
+<!-- Channel Item 1 -->
+<div class="flex items-center justify-between p-4 rounded-xl bg-surface-container-lowest shadow-[0_4px_20px_rgba(0,0,0,0.02)] transition-all hover:bg-surface-container-low">
+<div class="flex items-center gap-4">
+<div class="relative">
+<img alt="Veritasium" class="w-12 h-12 rounded-full object-cover grayscale-[30%]" data-alt="Close-up profile photo of a thoughtful science educator with glasses in a professional studio setting with soft lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBocWW1IVF1WomfUR_qOTYuwh577Vc1yXOKT1f4HfwKVIaHf_Su0t3DZBurwdNMjOsSV8UWyeAXmrpsK5eDgtchE_gZwfpitKPW-pCT7RNmPB1B-API7_f0ca6zhsCQTRumvPNzBD49ad0FxiSYakE4HZObT9W5Z4I7ZHPgMEQtUrI4suZ0DWRbF0o5kVl7S8RFw_JKOwjLOxJKgDMmAR2gtKgT_WeYjrBvD8lnbBmwO7_X78m9gNrBSbc64euKcXMeSJc_KRD1n6VN"/>
+<div class="absolute -bottom-1 -right-1 bg-red-600 text-white rounded-full p-0.5 border-2 border-white">
+<span class="material-symbols-outlined text-[10px]" style="font-variation-settings: 'FILL' 1;">play_circle</span>
+</div>
+</div>
+<div>
+<h4 class="font-bold text-on-surface">Veritasium</h4>
+<p class="text-xs text-on-surface-variant">Science &amp; Education</p>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<span class="text-[10px] font-bold uppercase tracking-widest text-secondary">Following</span>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-highest rounded-full peer peer-checked:after:translate-x-full after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+</div>
+<!-- Channel Item 2 -->
+<div class="flex items-center justify-between p-4 rounded-xl bg-surface-container-lowest shadow-[0_4px_20px_rgba(0,0,0,0.02)] transition-all hover:bg-surface-container-low">
+<div class="flex items-center gap-4">
+<div class="relative">
+<img alt="Ali Abdaal" class="w-12 h-12 rounded-full object-cover grayscale-[30%]" data-alt="Clean headshot of a smiling minimalist creator against a plain light grey background with warm aesthetic tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCn1h2rTHaTjbhoiowq6uq4o6Qu-wqO-LN8NsA9y78tMeUTjtI-XaDYE9O78YxtqAvN4mhm6gG8NUschuK1yaDCoe40NxQqa1nUSIKmCPLfX9xGwni0FBoNVTe_fqiXyZ0N5jDKMLztDeWOrGP8VSQS5a-imQDWaWPdGTe9hsRg5HW998Y-HqDL9AAeV-kUEbTjwatakatnc070HAqJeE5chlw51m5l-Hbba7vlgF1xZ9kcO2idlVZrRYqpmFRhXcn-OBcA9dv9TmXY"/>
+<div class="absolute -bottom-1 -right-1 bg-red-600 text-white rounded-full p-0.5 border-2 border-white">
+<span class="material-symbols-outlined text-[10px]" style="font-variation-settings: 'FILL' 1;">play_circle</span>
+</div>
+</div>
+<div>
+<h4 class="font-bold text-on-surface">Ali Abdaal</h4>
+<p class="text-xs text-on-surface-variant">Productivity &amp; Tech</p>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<span class="text-[10px] font-bold uppercase tracking-widest text-secondary">Following</span>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-highest rounded-full peer peer-checked:after:translate-x-full after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+</div>
+<!-- Channel Item 3 (Unfollowed State) -->
+<div class="flex items-center justify-between p-4 rounded-xl bg-surface-container-low transition-all">
+<div class="flex items-center gap-4">
+<div class="relative opacity-60">
+<img alt="Marques Brownlee" class="w-12 h-12 rounded-full object-cover grayscale" data-alt="Professional portrait of a tech reviewer in a dark minimalist studio with subtle blue rim lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-uuBj-4fqodfxFWvw7tbsKFRmHykr5WVlSgIRxmCDTKQDtEYMWK32USxWFi_Dsufm6cWDL7DP2KegIIjR66hncHmtE5vEeO0c09N3Go26xSQfSl2DzS7eksN0rtEVB1oHVf_SIMjumQuRH5LLRWTp_ZtZBmx6CElW_RLLYuMeDOQLNYxa6XSZKyFdIy7dXu4vVuDEkbOBSxp-7ECiD8jyP7vukxC9Z4O1vaNOGGNkKK-PDfISW9BJogITZZBRmN4C9eTmyQjwRPqs"/>
+<div class="absolute -bottom-1 -right-1 bg-red-600 text-white rounded-full p-0.5 border-2 border-white">
+<span class="material-symbols-outlined text-[10px]" style="font-variation-settings: 'FILL' 1;">play_circle</span>
+</div>
+</div>
+<div>
+<h4 class="font-bold text-on-surface opacity-60">MKBHD</h4>
+<p class="text-xs text-on-surface-variant opacity-60">Consumer Technology</p>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<span class="text-[10px] font-bold uppercase tracking-widest text-outline">Excluded</span>
+<label class="relative inline-flex items-center cursor-pointer">
+<input class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-highest rounded-full peer peer-checked:after:translate-x-full after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+</div>
+<!-- Channel Item 4 -->
+<div class="flex items-center justify-between p-4 rounded-xl bg-surface-container-lowest shadow-[0_4px_20px_rgba(0,0,0,0.02)] transition-all hover:bg-surface-container-low">
+<div class="flex items-center gap-4">
+<div class="relative">
+<img alt="Kurzgesagt" class="w-12 h-12 rounded-full object-cover" data-alt="Vibrant flat illustration of a colorful bird in a minimalist cosmic setting with clean lines and bright colors" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlIEWSPFmE2BUibyxCq_LsM2-_1cvsEKHB3lYoNc49pO9lF9NbbG9-KLaYUEGV_4lWWlxUzxjhdbhwnx9Tj0Y2v0IykjJ2NnhS5TTKh3Qpgjgf0DfGN0pgWN3keMGVWplhrBIOiIsxl9_8EjRAzqKLBLmxkPCubNNuyin6HgglTy1K9zr6Fgomv8tNmaebONDy6Tl3r_qrYxjy6s7KBX9qLZrs6R1rat2t7mTsQHh6C75Q5qWJRCXHZmblFD_kGIIj1TyJTZdBesv_"/>
+<div class="absolute -bottom-1 -right-1 bg-red-600 text-white rounded-full p-0.5 border-2 border-white">
+<span class="material-symbols-outlined text-[10px]" style="font-variation-settings: 'FILL' 1;">play_circle</span>
+</div>
+</div>
+<div>
+<h4 class="font-bold text-on-surface">Kurzgesagt</h4>
+<p class="text-xs text-on-surface-variant">Complex Science</p>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<span class="text-[10px] font-bold uppercase tracking-widest text-secondary">Following</span>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-highest rounded-full peer peer-checked:after:translate-x-full after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+</div>
+</div>
+<!-- Empty State Suggestion / Browse More -->
+<div class="mt-16 text-center">
+<div class="inline-flex p-4 rounded-full bg-surface-container-low mb-4">
+<span class="material-symbols-outlined text-primary-container scale-150">add_circle</span>
+</div>
+<h5 class="text-lg font-bold text-primary">Discover New Channels</h5>
+<p class="text-on-surface-variant text-sm mb-6">Based on your mindfulness goals, we recommend these sources.</p>
+<button class="bg-gradient-to-br from-primary to-primary-container text-on-primary px-8 py-3 rounded-xl font-bold transition-transform active:scale-95 shadow-lg shadow-primary/10">Browse Recommendations</button>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl fixed bottom-0 w-full z-50 pb-safe shadow-[0_-4px_20px_0_rgba(0,0,0,0.03)] bg-gradient-to-t from-slate-50/50">
+<div class="flex justify-around items-center w-full px-4 h-20 max-w-7xl mx-auto">
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-5 py-2 hover:text-indigo-700 transition-colors active:scale-90 duration-300" href="#">
+<span class="material-symbols-outlined">home_max</span>
+<span class="font-manrope text-[10px] font-semibold uppercase tracking-widest mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-indigo-900 dark:text-white bg-indigo-50 dark:bg-indigo-900/30 rounded-2xl px-5 py-2 active:scale-90 transition-transform duration-300" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">tune</span>
+<span class="font-manrope text-[10px] font-semibold uppercase tracking-widest mt-1">Rules</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-5 py-2 hover:text-indigo-700 transition-colors active:scale-90 duration-300" href="#">
+<span class="material-symbols-outlined">analytics</span>
+<span class="font-manrope text-[10px] font-semibold uppercase tracking-widest mt-1">Report</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-5 py-2 hover:text-indigo-700 transition-colors active:scale-90 duration-300" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-manrope text-[10px] font-semibold uppercase tracking-widest mt-1">Profile</span>
+</a>
+</div>
+</nav>
+</body></html>
